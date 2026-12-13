@@ -1,6 +1,5 @@
 # container-build-tools
 
-This repo contains tools I use to build the containers I maintain.
+This repo has moved to https://github.com/chimbosonic/containers and is now archived.
 
-tools:
-    - Resuable Workflow for Building, Signing and publishing a container [build-publish-container-resuable-workflow.yml](./.github/workflows/build-publish-container-resuable-workflow.yml) 
+The reusable workflow now lives at [build-image.yml](https://github.com/chimbosonic/containers/blob/main/.github/workflows/build-image.yml).
